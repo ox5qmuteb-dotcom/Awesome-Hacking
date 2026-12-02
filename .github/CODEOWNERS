@@ -1,0 +1,4 @@
+# Require the repository owner to review proposed changes to every path.
+# This takes effect only when branch protection requires code-owner approval.
+* @ox5qmuteb-dotcom
+/.github/CODEOWNERS @ox5qmuteb-dotcom
