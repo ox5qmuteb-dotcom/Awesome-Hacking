@@ -2,14 +2,13 @@
 
 Please follow the instructions below to make a contribution.
 
-This resource was made by the developers and hackers alike. We recognize all [contributors](#contributors).
+This resource was made by the developers and hackers alike.
 
 ## Table of Contents
 
 - [Adding to the list](#adding-to-the-list)
 - [Removing from the list](#removing-from-the-list)
-- [Downloads and copying](#downloads-and-copying)
-- [Contributors](#contributors)
+- [Repository access and reuse](#repository-access-and-reuse)
 
 ## Adding to the List
 
@@ -20,12 +19,8 @@ This resource was made by the developers and hackers alike. We recognize all [co
 
 - If you have any issues accessing any of the resources listed here, please let us know.
 
-## Downloads and Copying
+## Repository Access and Reuse
 
-This repository is public, so GitHub cannot technically prevent visitors from viewing, downloading, cloning, or copying its contents. To restrict access, the repository owner must change its visibility to private and manage access permissions. For public content, permitted reuse is governed by the repository's license and applicable law; do not copy material without permission, and preserve required attribution and license notices.
+This repository is public, so GitHub cannot technically prevent visitors from viewing, downloading, cloning, copying, or creating similarly structured files. Preventing cloning requires changing the repository to private and managing authorized access.
 
-## Contributors
-
-<a href="https://github.com/hack-with-github/awesome-hacking/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=hack-with-github/awesome-hacking" />
-</a>
+Contributors must submit only original work or material they are authorized to share. Similarity between projects alone does not establish copying. Any reuse must follow the repository license and preserve required copyright, attribution, and license notices.
